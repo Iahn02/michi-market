@@ -29,7 +29,7 @@ También puedes registrar una cuenta nueva.
 
 ## Datos
 
-Todavía no hay backend: `src/services/mockAdapter.js` responde las 13 rutas del [contrato de la API](../hito-1-diseno-y-prototipo/5-api/contrato-api.md) y guarda los cambios en `localStorage`. Para volver a los datos iniciales, borra los datos del sitio en el navegador.
+Todavía no hay backend: `src/services/mockAdapter.js` responde las 13 rutas del [contrato de la API](https://github.com/Iahn02/michi-market/blob/main/hito-1-diseno-y-prototipo/5-api/contrato-api.md) y guarda los cambios en `localStorage`. Para volver a los datos iniciales, borra los datos del sitio en el navegador.
 
 Para usar la API real, copia `.env.example` como `.env` y define `VITE_API_URL`. Las vistas no cambian.
 
