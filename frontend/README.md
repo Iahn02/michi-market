@@ -4,6 +4,8 @@ Aplicación cliente en React del marketplace de artículos y accesorios para gat
 
 **Integrante:** Iahn Vera
 
+En producción: <https://michi-market.onrender.com>
+
 ## Ejecutar
 
 Requiere Node.js 22.12 o superior.

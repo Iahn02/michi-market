@@ -4,6 +4,8 @@ API REST del marketplace de artículos y accesorios para gatos, con Express, Pos
 
 **Integrante:** Iahn Vera
 
+En producción: `https://michi-market-api.onrender.com`
+
 ## Requisitos
 
 Node.js 22.12 o superior y PostgreSQL en marcha.
