@@ -2,7 +2,7 @@
 
 Marketplace de artículos y accesorios para gatos: las personas registradas publican productos nuevos o usados, exploran la tienda, guardan favoritos y contactan a quien vende.
 
-**Integrantes:** _(completar: 2 a 3 personas)_
+**Integrante:** Iahn Vera
 
 ## Contenido de la entrega
 
