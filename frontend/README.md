@@ -29,9 +29,10 @@ También puedes registrar una cuenta nueva.
 
 ## Datos
 
-Todavía no hay backend: `src/services/mockAdapter.js` responde las 13 rutas del [contrato de la API](https://github.com/Iahn02/michi-market/blob/main/hito-1-diseno-y-prototipo/5-api/contrato-api.md) y guarda los cambios en `localStorage`. Para volver a los datos iniciales, borra los datos del sitio en el navegador.
+La app tiene dos modos:
 
-Para usar la API real, copia `.env.example` como `.env` y define `VITE_API_URL`. Las vistas no cambian.
+- **API simulada (por defecto).** `src/services/mockAdapter.js` responde las 13 rutas del [contrato de la API](https://github.com/Iahn02/michi-market/blob/main/hito-1-diseno-y-prototipo/5-api/contrato-api.md) y guarda los cambios en `localStorage`. Para volver a los datos iniciales, borra los datos del sitio en el navegador.
+- **API real.** Levanta el [backend](https://github.com/Iahn02/michi-market/tree/main/backend), copia `.env.example` como `.env`, define `VITE_API_URL=http://localhost:3000` y reinicia `npm run dev`.
 
 ## Dónde está cada requerimiento
 

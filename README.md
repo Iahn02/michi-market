@@ -8,6 +8,7 @@ Proyecto final del bootcamp: marketplace de artículos y accesorios para gatos. 
 |---|---|
 | 1. Diseño y prototipo | [hito-1-diseno-y-prototipo](hito-1-diseno-y-prototipo/README.md) |
 | 2. Desarrollo frontend | [frontend](frontend/README.md) |
+| 3. Desarrollo backend | [backend](backend/README.md) |
 
 ## Regenerar los bocetos y diagramas
 
