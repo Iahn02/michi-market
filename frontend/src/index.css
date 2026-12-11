@@ -1,0 +1,38 @@
+:root {
+  --michi: #e8742c;
+  --michi-dark: #c95f1c;
+  --michi-soft: #fdeedf;
+}
+
+a { color: var(--michi-dark); }
+
+.btn-primary, .btn-outline-primary {
+  --bs-btn-border-color: var(--michi);
+  --bs-btn-hover-bg: var(--michi-dark);
+  --bs-btn-hover-border-color: var(--michi-dark);
+  --bs-btn-active-bg: var(--michi-dark);
+  --bs-btn-active-border-color: var(--michi-dark);
+  --bs-btn-disabled-border-color: var(--michi);
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--michi);
+  --bs-btn-disabled-bg: var(--michi);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--michi-dark);
+  --bs-btn-disabled-color: var(--michi-dark);
+}
+
+.form-check-input:checked { background-color: var(--michi); border-color: var(--michi); }
+.page-link { color: var(--michi-dark); }
+.active > .page-link { background-color: var(--michi); border-color: var(--michi); }
+
+.hero { background: var(--michi-soft); }
+.price { color: var(--michi-dark); font-weight: 700; }
+.card-image { aspect-ratio: 4 / 3; object-fit: cover; }
+.avatar { width: 56px; height: 56px; object-fit: cover; border-radius: 50%; background: var(--michi-soft); }
+.avatar-lg { width: 120px; height: 120px; }
+.form-narrow { max-width: 460px; }
+.heart { font-size: 1.4rem; line-height: 1; color: var(--michi); text-decoration: none; }
