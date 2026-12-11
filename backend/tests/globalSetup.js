@@ -17,6 +17,7 @@ const run = async (database, work) => {
 }
 
 module.exports = async () => {
+  process.env.NODE_ENV = 'test'
   await run('postgres', async (client) => {
     const { rowCount } = await client.query('SELECT 1 FROM pg_database WHERE datname = $1', [TEST_DB])
     if (!rowCount) await client.query(`CREATE DATABASE ${TEST_DB}`)

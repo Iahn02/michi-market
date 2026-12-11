@@ -1,0 +1,50 @@
+# Blueprint de Render: base de datos, API y aplicación cliente de Michi Market.
+# Los secretos no se escriben aquí: Render genera JWT_SECRET y enlaza DATABASE_URL.
+databases:
+  - name: michi-market-db
+    plan: free
+    region: oregon
+    databaseName: michimarket
+    postgresMajorVersion: "17"
+
+services:
+  - type: web
+    name: michi-market-api
+    runtime: node
+    plan: free
+    region: oregon
+    rootDir: backend
+    buildCommand: npm ci --omit=dev
+    # Crea las tablas solo si la base está vacía y luego inicia la API
+    startCommand: node init-db.js && npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: michi-market-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGIN
+        value: https://michi-market.onrender.com
+
+  - type: web
+    name: michi-market
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # Vite la incrusta al compilar; sin ella la app usaría la API simulada
+      - key: VITE_API_URL
+        value: https://michi-market-api.onrender.com
+    routes:
+      # React Router: cualquier ruta se resuelve en index.html
+      - type: rewrite
+        source: /*
+        destination: /index.html
